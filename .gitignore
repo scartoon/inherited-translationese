@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+corpus/
+texts/
+*.epub
+*.txt
+!requirements*.txt
