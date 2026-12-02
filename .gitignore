@@ -227,3 +227,8 @@ texts/
 *.epub
 *.txt
 !requirements*.txt
+*.pdf
+*.docx
+*.csv
+*.jsonl
+*.parquet
